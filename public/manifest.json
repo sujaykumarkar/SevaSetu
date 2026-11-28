@@ -1,0 +1,11 @@
+{
+  "short_name": "SevaSetu",
+  "name": "SevaSetu - सेवासेतु | Civic Emergency Platform",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#FF6B00",
+  "background_color": "#FAFAF8",
+  "orientation": "portrait-primary",
+  "description": "India's unified civic emergency platform - SOS alerts, blood donors, missing persons, disaster relief, elderly assistance."
+}

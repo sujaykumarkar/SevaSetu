@@ -1,0 +1,15 @@
+{
+	"servers": {
+		"back4app": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"@back4app/mcp-server-back4app@latest",
+				"--account-key",
+				"vptkORGxVkfe3rw6rb4xRNHI3fZMvTTYEGHuGKTx"
+			],
+			"type": "stdio"
+		}
+	},
+	"inputs": []
+}
