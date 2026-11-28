@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { MdVolunteerActivism, MdPhone, MdEmail, MdLocationOn } from 'react-icons/md';
-import { FaInstagram, FaFacebook } from 'react-icons/fa';
+import { FaInstagram } from 'react-icons/fa';
 
 const COLS = [
   { title: 'Services', hi: 'सेवाएं', links: [
